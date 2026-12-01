@@ -3,6 +3,7 @@ import "./globals.css";
 import { GoogleAnalytics } from "@/components/shared/GoogleAnalytics";
 import { AnalyticsTracker } from "@/components/shared/AnalyticsTracker";
 import { ServiceWorkerRegistration } from "@/components/shared/ServiceWorkerRegistration";
+import { Analytics } from "@vercel/analytics/next";
 
 export const viewport: Viewport = {
   themeColor: "#FFFFFF",
@@ -75,6 +76,7 @@ export default function RootLayout({
         <AnalyticsTracker />
         <ServiceWorkerRegistration />
         {children}
+        <Analytics />
       </body>
     </html>
   );
